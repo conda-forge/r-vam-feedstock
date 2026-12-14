@@ -3,7 +3,7 @@
 
 package:
   name: r-vam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 703649a81d2691179bf1dc03c395d0740b721c4d16dd528d67441039ee9f84da
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
